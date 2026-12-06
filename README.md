@@ -1,0 +1,1 @@
+## This project compares A*, Dijkstra's and Greedy path planning algorithms on a grid, written in raw C++.
