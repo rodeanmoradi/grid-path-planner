@@ -1,5 +1,8 @@
-main: main.o
-	g++ main.o -o main
+build/main: build/grid.o build/main.o
+	g++ build/grid.o build/main.o -o build/main
 
-main.o: main.cpp
-	g++ -c main.cpp
+build/main.o: src/main.cpp src/grid.h
+	g++ -c src/main.cpp -o build/main.o
+
+build/grid.o: src/grid.h src/grid.cpp
+	g++ -c src/grid.cpp -o build/grid.o

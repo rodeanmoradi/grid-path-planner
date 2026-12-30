@@ -6,8 +6,8 @@
       "type": "lldb",
       "request": "launch",
       "args": [],
-      "cwd": "/Users/rodeanmoradi/grid-path-planner",
-      "program": "/Users/rodeanmoradi/grid-path-planner/build/Debug/outDebug"
+      "cwd": "/Users/rodeanmoradi/grid-path-planner/src",
+      "program": "/Users/rodeanmoradi/grid-path-planner/src/build/Debug/outDebug"
     }
   ]
 }
